@@ -17,7 +17,7 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 ## Windows  
 - VisualStudioのインストール  
   ダウンロードサイト：https://www.visualstudio.com/ja-jp/products/visual-studio-express-vs.aspx  
-  Microsoft Visual Studio Express 2013 for Windows Desktop  
+  Microsoft Visual Studio Community 2017  
 
 - CMakeの導入  
   ダウンロードサイト：http://www.cmake.org/  
