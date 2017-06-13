@@ -130,10 +130,10 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   sssdk.slnソリューションを開きます。  
   ソリューションエクスプローラーから次のプロジェクトのプロパティを開き設定を変更します。 
   
-  scriptbase_converter  
-  viewer_sample_gl  
+  - Ss6Converter  
+  - viewer_sample_gl  
 　  
-  プロパティの設定  
+- プロパティの設定  
   VC++ディレクトリを選択  
   C/C++＞全般  
   追加のインクルードディレクトリに設定されているboostライブラリのパスを変更する。  
