@@ -76,7 +76,7 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 - glew
   ダウンロードサイト：http://glew.sourceforge.net/  
   動作確認バージョン：2.0.0  
-  glew-1.11.0-win32.zipをダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。  
+  glew-2.0.0.zipをダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。  
 
   - Cmake(cmake-gui)を実行  
     Where is the source code:　に　glew-2.0.0/build/cmake を設定します。  
