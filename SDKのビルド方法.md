@@ -57,8 +57,8 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 
   - Boost C++ Libraries  
     ダウンロードサイト：http://www.boost.org/  
-    動作確認バージョン：1.56.0  
-    boost_1_56_0.zipをダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。  
+    動作確認バージョン：1.64.0  
+    boost_1_64_0.zipをダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。  
     VS2012 の開発者コマンド プロンプトを起動します。資料（http://msdn.microsoft.com/ja-jp/library/ms229859(v=vs.110).aspx）  
 
   - コマンドプロンプトで次のコマンドを実行します。  
