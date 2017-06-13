@@ -36,7 +36,7 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 
   - configureボタンを押す。  
     visual studioのバージョンを選択する画面が表示されるので、  
-    Visual Studio 11 2012  
+    Visual Studio 15 2017 Win64bit  
     Use default native compilers  
     を選択し、Finishボタンを押します。  
 
@@ -70,16 +70,34 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
     Program Filesのような管理者権限が必要なフォルダは権限がないとインストールに失敗するので避けたほうがよいでしょう。  
 　  
     続けて次のコマンドを実行します。  
-    b2.exe install -j2 toolset=msvc-11.0 --prefix=C:\boost\  
-    msvc-11.0　が　VisualStudio2012用ライブラリ作成の設定になります。  
+    b2.exe install -j2 toolset=msvc --prefix=C:\boost\  
+    msvc0　が　VisualStudio用ライブラリ作成の設定になります。  
 
 - glew
   ダウンロードサイト：http://glew.sourceforge.net/  
-  動作確認バージョン：1.11.0  
+  動作確認バージョン：2.0.0  
   glew-1.11.0-win32.zipをダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。  
-　  
-  C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include に　glew-1.11.0\include\GL フォルダをコピーします。  
-  C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\lib　に　glew-1.11.0\lib\Release\Win32\glew32.lib をコピーします。  
+
+  - Cmake(cmake-gui)を実行  
+    Where is the source code:　に　glew-2.0.0/build/cmake を設定します。  
+    Where to build the binaries: に　glew-2.0.0/build/project を設定します。  
+
+  - configureボタンを押す。  
+    visual studioのバージョンを選択する画面が表示されるので、  
+    Visual Studio 15 2017 Win64bit  
+    Use default native compilers  
+    を選択し、Finishボタンを押します。  
+
+  - 画面中央に赤字で表示される項目の変更  
+    CMAKE_INSTALL_PREFIX　の Valueをクリックし、  
+    SpriteStudio6-SDK\Build\program  
+    を設定しconfigureボタンを押します。  
+
+  - 赤で表示される項目がなくなったら、Generateボタンを押します。  
+    SpriteStudio6-SDK\Build\projectフォルダににVisual Studioのソリューションファイルが作成されます。  
+  Cmakeを使用してプロジェクトを作成します。  　  
+  C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include に　glew-2.0.0\include\GL フォルダをコピーします。  
+  C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\lib　に　glew-2.0.0\build\project\lib\Release\glew32.lib をコピーします。  
 
 - glfw
   ダウンロードサイト：http://www.glfw.org/download.html  
