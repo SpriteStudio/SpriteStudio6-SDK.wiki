@@ -88,24 +88,34 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
     Use default native compilers  
     を選択し、Finishボタンを押します。  
 
-  - 画面中央に赤字で表示される項目の変更  
-    CMAKE_INSTALL_PREFIX　の Valueをクリックし、  
-    SpriteStudio6-SDK\Build\program  
-    を設定しconfigureボタンを押します。  
-
-  - 赤で表示される項目がなくなったら、Generateボタンを押します。  
+  - Generateボタンを押します。  
     SpriteStudio6-SDK\Build\projectフォルダににVisual Studioのソリューションファイルが作成されます。  
-  Cmakeを使用してプロジェクトを作成します。  　  
-  C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include に　glew-2.0.0\include\GL フォルダをコピーします。  
-  C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\lib　に　glew-2.0.0\build\project\lib\Release\glew32.lib をコピーします。  
+
+  - ビルドします  　  
+    C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include に　glew-2.0.0\include\GL フォルダをコピーします。  
+    C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\lib　に　glew-2.0.0\build\project\lib\Release\glew32.lib をコピーします。  
 
 - glfw
   ダウンロードサイト：http://www.glfw.org/download.html  
-  動作確認バージョン：Version 3.0.4  
-  32-bit Windows binariesをクリックして　glfw-3.0.4.bin.WIN32.zip　をダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。  
+  動作確認バージョン：Version 3.2.1  
+  Source packageをクリックして　glfw-3.2.1.zip　をダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。  
 
-  C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include に　glfw-3.0.4.bin.WIN32\include\GLFW フォルダをコピーします。  
-  C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\lib　に　glfw-3.0.4.bin.WIN32\lib-msvc110\glfw3.lib をコピーします。  
+  - Cmake(cmake-gui)を実行  
+    Where is the source code:　に　glfw-3.2.1 を設定します。  
+    Where to build the binaries: に　glfw-3.2.1\project を設定します。  
+
+  - configureボタンを押す。  
+    visual studioのバージョンを選択する画面が表示されるので、  
+    Visual Studio 15 2017 Win64bit  
+    Use default native compilers  
+    を選択し、Finishボタンを押します。  
+
+  - Generateボタンを押します。  
+    glfw-3.2.1\projectフォルダににVisual Studioのソリューションファイルが作成されます。  
+
+  - ビルドします  　  
+    C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include に　glew-2.0.0\include\GL フォルダをコピーします。  
+    C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\lib　に　glew-2.0.0\build\project\lib\Release\glew32.lib をコピーします。  
 
 - AntTweakBar  
   ダウンロードサイト：http://anttweakbar.sourceforge.net/doc/  
