@@ -84,7 +84,7 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 
   - configureボタンを押す。  
     visual studioのバージョンを選択する画面が表示されるので、  
-    Visual Studio 15 2017 Win64bit  
+    Visual Studio 15 2017  
     Use default native compilers  
     を選択し、Finishボタンを押します。  
 
@@ -108,7 +108,7 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 
   - configureボタンを押す。  
     visual studioのバージョンを選択する画面が表示されるので、  
-    Visual Studio 15 2017 Win64bit  
+    Visual Studio 15 2017  
     Use default native compilers  
     を選択し、Finishボタンを押します。  
 
@@ -116,16 +116,20 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
     glfw-3.2.1\projectフォルダににVisual Studioのソリューションファイルが作成されます。  
 
   - ビルドします  　  
-    C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include に　glew-2.0.0\include\GL フォルダをコピーします。  
-    C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\lib　に　glew-2.0.0\build\project\lib\Release\glew32.lib をコピーします。  
+    C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.10.25017\include に  
+    glew-2.0.0\include\GL フォルダをコピーします。  
+    C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.10.25017\lib\x86　に  
+    glew-2.0.0\build\project\lib\Release\glew32.lib をコピーします。  
 
 - AntTweakBar  
   ダウンロードサイト：http://anttweakbar.sourceforge.net/doc/  
   動作確認バージョン：Version 1.16  
   AntTweakBar_116.zip　をダウンロードしzipファイルを解凍後、適当なフォルダに移動します。  
 　  
-  C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include に　AntTweakBar\include\AntTweakBar.h をコピーします。  
-  C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\lib　に　AntTweakBar\lib\AntTweakBar.lib をコピーします。  
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.10.25017\include に  
+  AntTweakBar\include\AntTweakBar.h をコピーします。  
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.10.25017\lib\x86　に  　
+  AntTweakBar\lib\AntTweakBar.lib をコピーします。  
 
 - ソリューションのビルド  
   ライブラリパスの設定  
