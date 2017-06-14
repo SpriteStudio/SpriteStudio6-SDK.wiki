@@ -155,8 +155,6 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   Pythonを別のフォルダへインストールした場合は変更を行う。  
 　  
   ALL_BUILDプロジェクトのビルドを行う。  
-  scriptbase_converter は　python27_d.lib　が存在しないためデバッグでのビルドができません。  
-  viewer_sample_gl は　glfw3d.lib　が存在しないためデバッグでのビルドができません。  
 
 - 実行  
   SpriteStudio6-SDK\Build\project\Debugフォルダにデバッグ版の実行ファイルが作成されます。  
