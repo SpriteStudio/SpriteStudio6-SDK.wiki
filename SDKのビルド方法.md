@@ -117,9 +117,9 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 
   - ビルドします  　  
     C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.10.25017\include に  
-    glew-2.0.0\include\GL フォルダをコピーします。  
+    glfw-3.2.1\include\GLFW フォルダをコピーします。  
     C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.10.25017\lib\x86　に  
-    glew-2.0.0\build\project\lib\Release\glew32.lib をコピーします。  
+    glfw-3.2.1\project\src\Release\glfw3.lib をコピーします。  
 
 - AntTweakBar  
   ダウンロードサイト：http://anttweakbar.sourceforge.net/doc/  
