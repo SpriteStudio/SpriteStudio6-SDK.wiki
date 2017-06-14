@@ -159,7 +159,7 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 - 実行  
   SpriteStudio6-SDK\Build\project\Debugフォルダにデバッグ版の実行ファイルが作成されます。  
   SpriteStudio6-SDK\Build\project\Releaseフォルダにリリース版の実行ファイルが作成されます。  
-  scriptbase_converter.exe　の実行には同じフォルダに　AntTweakBar.dll　をコピーする必要があります。  
+  SS6Converter.exe　の実行には同じフォルダに　AntTweakBar.dll　をコピーする必要があります。  
   viewer_sample_gl.exe　の実行には同じフォルダに　AntTweakBar.dll、glew32.dll　をコピーする必要があります。  
 
 ## MacOSX
