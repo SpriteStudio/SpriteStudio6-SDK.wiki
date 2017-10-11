@@ -38,7 +38,7 @@ SpriteStudio6 SDK Ver1.0.0はSpriteStudio6.0.0に対応しております。
 ## Ss6Converterについて
 SS6Playerで使用するssbpファイルはSpriteStudioSDKに付属されているSs6converterで作成します。  
 Ss6converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
-[フォーマットバージョンの一覧はこちら](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
+[Ss6converterの取得やフォーマットバージョンの一覧はこちら](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
 SS6Player(ForCocos2d-x、ssbplib)の対応しているフォーマットバージョンを確認し、対応したSs6converterを使用してください。  
 フォーマットバージョンが異なる場合ssbpファイル読み込み時にエラーとなります。  
 プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合は動作している組み合わせを継続して使用する事を検討してください。  
