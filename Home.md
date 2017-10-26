@@ -1,6 +1,6 @@
 ===============================================================
 
-# SpriteStudio 6 SDK v1.0.0
+# SpriteStudio 6 SDK v1.1.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -10,7 +10,7 @@
 本SDKは、[OPTPiX SpriteStudio 6](http://www.webtech.co.jp/spritestudio/)で製作されたデータ(sspj,ssce,ssae,ssee)をユーザーの皆様の再生環境に応じて柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。  
 
 - sspjLib :SpriteStudioのプロジェクトファイルsspjを解析するためのライブラリです。  
-  - ローダー：SpriteStudio 5 形式のファイル(sspj,ssce,ssae,ssee）の読み込みモジュール  
+  - ローダー：SpriteStudio 6 形式のファイル(sspj,ssce,ssae,ssee）の読み込みモジュール  
   - アニメータ：座標変換、補間計算などを行うアニメーションモジュール  
   - ドローワー：OpenGL を利用した描画モジュール
 
