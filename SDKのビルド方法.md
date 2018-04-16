@@ -36,7 +36,7 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 
   - configureボタンを押す。  
     visual studioのバージョンを選択する画面が表示されるので、  
-    Visual Studio 15 2017 Win64bit  
+    Visual Studio 15 2017  
     Use default native compilers  
     を選択し、Finishボタンを押します。  
 
