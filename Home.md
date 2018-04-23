@@ -47,7 +47,7 @@ SS6Player(ForCocos2d-x、ssbplib)の対応しているフォーマットバー�
 [SDKのビルド方法を参照してください。](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)  
 
 ## リファレンス
-[こちらを参照してください。](http://spritestudio.github.io/SpriteStudio6-SDK/SDK/index.html)  
+[こちらを参照してください。](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html) 
 
 ## ブランチ について
 SpriteStudioSDKにはmasterとdevelopがあり、プレイヤーを含む最新のコードはdevelopにコミットされます。  
