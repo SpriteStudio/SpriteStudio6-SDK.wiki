@@ -44,7 +44,8 @@ SS6Player(ForCocos2d-x、ssbplib)の対応しているフォーマットバー�
 プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合は動作している組み合わせを継続して使用する事を検討してください。  
 
 ## SDKのビルド方法について
-[SDKのビルド方法を参照してください。](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)  
+- [SpriteStudio 6 SDKの使い方 - SS6Converter、ビューアーをビルドする方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output6/sdk/#viewer_build)<br>ヘルプセンターのページにジャンプします。
+- [SDKのビルド方法](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)  
 
 ## リファレンス
 [こちらを参照してください。](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html) 
