@@ -8,7 +8,7 @@
 - [更新履歴master](https://github.com/SpriteStudio/SpriteStudio6-SDK/commits/master)
 - [更新履歴develop](https://github.com/SpriteStudio/SpriteStudio6-SDK/commits/develop)
 
-### ダウンロード
+### ツールダウンロード
  - [Ss6Convertor(Windows)](https://github.com/SpriteStudio/SpriteStudio6-SDK/raw/master/Tools/Ss6Converter.zip)
  - [Ss6Convertor(Mac)](https://github.com/SpriteStudio/SpriteStudio6-SDK/raw/master/Tools/Ss6Converter_Mac.zip)
  - [viewer_sample(Windows)](https://github.com/SpriteStudio/SpriteStudio6-SDK/raw/master/Tools/viewer_sample.zip)
