@@ -8,6 +8,8 @@
 - [更新履歴master](https://github.com/SpriteStudio/SpriteStudio6-SDK/commits/master)
 - [更新履歴develop](https://github.com/SpriteStudio/SpriteStudio6-SDK/commits/develop)
 
+### ダウンロード
+
 ### SS6Player、便利なツール  
   - [OPTPiX ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)  
   - [GitHubのSpriteStudioリポジトリ](https://github.com/SpriteStudio?tab=repositories)  
