@@ -1,6 +1,6 @@
 ===============================================================
 
-# SpriteStudio 6 SDK v1.3.2
+# SpriteStudio 6 SDK v1.3.3
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
