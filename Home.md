@@ -43,6 +43,11 @@ SS6Player(ForCocos2d-x、ssbplib)の対応しているフォーマットバー�
 フォーマットバージョンが異なる場合ssbpファイル読み込み時にエラーとなります。  
 プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合は動作している組み合わせを継続して使用する事を検討してください。  
 
+## 付属ツールのOSX版ダウンロードについて
+OSX10.12から直接ダウンロードしたZipファイル内のアプリは仮想環境で実行されるため、GUIからコンバータが呼び出せずに正常に動
+作しなくなりました。  
+Gitクライアントからリポジトリをクローンしてコンバータを取得していただきますようお願いいたします。  
+
 ## SDKのビルド方法について
 - [SpriteStudio 6 SDKの使い方 - SS6Converter、ビューアーをビルドする方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output6/sdk/#viewer_build)<br />*※ヘルプセンターのページにジャンプします。*
 - [SDKのビルド方法](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)  
