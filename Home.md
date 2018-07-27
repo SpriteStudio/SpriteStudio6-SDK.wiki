@@ -1,6 +1,6 @@
 ===============================================================
 
-# SpriteStudio 6 SDK v1.4.0
+# SpriteStudio 6 SDK v1.5.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -31,7 +31,7 @@
 ご利用いただきますようお願い致します。  
 
 ## 対応するSpriteStudioのバージョンについて  
-SpriteStudio6 SDK Ver1.4.0はSpriteStudio6.1.3に対応しております。 
+SpriteStudio6 SDK Ver1.5.0はSpriteStudio6.2.0に対応しております。 
 
 [こちらのページをご参照ください。](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
 
@@ -44,9 +44,7 @@ SS6Player(ForCocos2d-x、ssbplib)の対応しているフォーマットバー�
 プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合は動作している組み合わせを継続して使用する事を検討してください。  
 
 ## 付属ツールのOSX版ダウンロードについて
-OSX10.12から直接ダウンロードしたZipファイル内のアプリは仮想環境で実行されるため、GUIからコンバータが呼び出せずに正常に動
-作しなくなりました。  
-Gitクライアントからリポジトリをクローンしてコンバータを取得していただきますようお願いいたします。  
+dmg形式で含まれているものはマウント後、適当なフォルダへインストールして使用してください。  
 
 ## SDKのビルド方法について
 - [SpriteStudio 6 SDKの使い方 - SS6Converter、ビューアーをビルドする方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output6/sdk/#viewer_build)<br />*※ヘルプセンターのページにジャンプします。*
