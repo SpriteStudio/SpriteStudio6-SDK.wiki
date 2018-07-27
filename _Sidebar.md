@@ -10,9 +10,9 @@
 
 ### ツールダウンロード
  - [Ss6Convertor(Windows)](https://github.com/SpriteStudio/SpriteStudio6-SDK/raw/master/Tools/Ss6Converter.zip)
- - [Ss6Convertor(Mac)](https://github.com/SpriteStudio/SpriteStudio6-SDK/raw/master/Tools/Ss6Converter_Mac.zip)
+ - [Ss6Convertor(Mac)](https://github.com/SpriteStudio/SpriteStudio6-SDK/raw/master/Tools/Ss6Converter_Mac.dmg)
  - [viewer_sample(Windows)](https://github.com/SpriteStudio/SpriteStudio6-SDK/raw/master/Tools/viewer_sample.zip)
- - [viewer_sample(Mac)](https://github.com/SpriteStudio/SpriteStudio6-SDK/raw/master/Tools/viewer_sample_Mac.zip)
+ - viewer_sample(Mac)6.2.0対応ビュアは準備中です。  
 
 ### SS6Player、便利なツール  
   - [OPTPiX ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)  
