@@ -45,7 +45,6 @@ SS6Player(ForCocos2d-x、ssbplib)の対応しているフォーマットバー�
 
 ## 付属ツールのOSX版ダウンロードについて
 dmg形式で含まれているものはマウント後、適当なフォルダへインストールして使用してください。  
-※1.5.0対応のMac版のビュアは現在準備中です。  
 
 ## SDKのビルド方法について
 - [SpriteStudio 6 SDKの使い方 - SS6Converter、ビューアーをビルドする方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output6/sdk/#viewer_build)<br />*※ヘルプセンターのページにジャンプします。*
