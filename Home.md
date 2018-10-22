@@ -16,7 +16,7 @@
 
 - Tools：ライブラリを使用して作成されたツールです。  
  - ビューアー：Windows/Mac 用ビューアーサンプル  
- - コンバータ：sspjファイルから汎用バイナリファイルssbpへ変換します。  
+ - コンバータ：sspjファイルから再生プログラム用のファイル(.ssbp .json等)へ変換します。  
 
 - 想定している用途  
 本SDKの用途としては、sspjを解析して新たなプラットフォーム用プレイヤーを作成する、必要な形にデータを加工するツールの作成となります。  
@@ -35,13 +35,12 @@ SpriteStudio6 SDK Ver1.5.0はSpriteStudio6.2.0に対応しております。
 
 [こちらのページをご参照ください。](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
 
-## Ss6Converterについて
-SS6Playerで使用するssbpファイルはSpriteStudioSDKに付属されているSs6converterで作成します。  
-Ss6converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
-[Ss6converterの取得やフォーマットバージョンの一覧はこちら](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
-SS6Player(ForCocos2d-x、ssbplib)の対応しているフォーマットバージョンを確認し、対応したSs6converterを使用してください。  
-フォーマットバージョンが異なる場合ssbpファイル読み込み時にエラーとなります。  
-プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合は動作している組み合わせを継続して使用する事を検討してください。  
+## ssbpファイルを利用する場合の注意点
+
+- ssbpファイルにはフォーマットバージョンが存在し、ご利用の再生プログラム(SS6Player for Cocos2d-x および ssbpLib)のバージョンに応じて対応したフォーマットのファイルを出力するコンバータ(本SDK同梱)を利用する必要があります。  
+- 下記の対応表を確認の上、該当するバージョンのコンバータを使用してください。
+  - [各バージョンの対応表はこちら](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%A8%E3%81%AE%E4%BA%92%E6%8F%9B%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
+- フォーマットバージョンが異なる場合ssbpファイル読み込み時にエラーとなります。  
 
 ## 付属ツールのOSX版ダウンロードについて
 dmg形式で含まれているものはマウント後、適当なフォルダへインストールして使用してください。  
