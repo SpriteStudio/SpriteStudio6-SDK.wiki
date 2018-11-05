@@ -83,6 +83,8 @@ http://glew.sourceforge.net/
 http://www.glfw.org/  
 - anttweakbar  
 http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download  
+- JUCE 5  
+https://shop.juce.com/get-juce  
 
 ## <a name="3rdPartys">SpriteStudio 5 3rdPartys  
 ご好意で提供していただいたプログラムを公開しています。  
