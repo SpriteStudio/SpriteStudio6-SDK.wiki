@@ -162,6 +162,21 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   SS6Converter.exe　の実行には同じフォルダに　AntTweakBar.dll　をコピーする必要があります。  
   viewer_sample_gl.exe　の実行には同じフォルダに　AntTweakBar.dll、glew32.dll　をコピーする必要があります。  
 
+- Viewer2のビルド
+    - JUCE5の導入  
+    以下のサイトからJUCE5をダウンロードし、C:\以下に解凍します。
+        - ダウンロードサイト : [https://shop.juce.com/get-juce](https://shop.juce.com/get-juce)  
+        - 解凍先 : C:\JUCE\\...  
+    - ソリューションファイルの生成  
+    JUCE5にはCMakeに相当するプログラム(Projucer.exe)が付属します。本リポジトリのViewer2.jucerをダブルクリックするとProjucer.exeが起動します。  
+    起動したProjuce.exe上で、ソリューションファイル作成ボタン(右上にある丸いVisualStudioのアイコン)を押下します。  
+    ソリューションファイル(SSViewer2.sln)が生成されます。
+        - Viewer2.jucer : SpriteStudio6-SDK\Build\Viewer2\Viewer2.jucer  
+        - Projucer : C:\JUCE\Projucer.exe  
+        - SSViewer2.sln : SpriteStudio6-SDK\Build\Viewer2\Builds\VisualStudio2017\SSViewer2.sln
+    - ビルド  
+    SSViewer2.slnをVisualStuidoで開き、ビルドを実行します。
+
 ## MacOSX
 - glfw3	 
   http://www.glfw.org/  
@@ -185,6 +200,21 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   https://github.com/davidcox/AntTweakBar  
 　  
   Mac標準ではwgetができないため、これも先にbrewで導入下さい。  
+
+- Viewer2のビルド
+    - JUCE5の導入  
+    以下のサイトからJUCE5をダウンロードし、ホームディレクトリに解凍します。
+        - ダウンロードサイト : [https://shop.juce.com/get-juce](https://shop.juce.com/get-juce)  
+        - 解凍先 : ~/JUCE/...  
+    - プロジェクトファイルの生成  
+    JUCE5にはCMakeに相当するプログラム(Projucer.app)が付属します。本リポジトリのViewer2.jucerをダブルクリックするとProjucer.appが起動します。  
+    起動したProjucer.app上で、プロジェクトファイル作成ボタン(右上にある丸いXCodeのアイコン)を押下します。  
+    プロジェクトファイル(SSViewer2.xcodeproj)が生成されます。
+        - Viewer2.jucer : SpriteStudio6-SDK/Build/Viewer2/Viewer2.jucer  
+        - Projucer : ~/JCUE/Projucer.app  
+        - SSViewer2.xcodeproj : SpriteStudio6-SDK/Build/Viewer2/Builds/MacOSX/SSViewer2.xcodeproj
+    - ビルド  
+    SSViewer2.xcodeprojをXCodeで開き、ビルドを実行します。
 
 ## ビルド確認環境
 Windows8.1 Pro 64bit　Microsoft Visual Studio Express 2013 for Windows Desktop  
