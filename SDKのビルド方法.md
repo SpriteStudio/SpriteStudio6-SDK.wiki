@@ -10,7 +10,7 @@ GUI でのビルド手順については [SDKのビルド方法(GUI編)](https:/
     - [chocolatey](https://chocolatey.org/)
     - Qt (*1)
     - git
-2. `SpriteStudio6-SDK\Build\Depends\prepare.bat` を管理者権限で実行してください。
+2. `SpriteStudio6-SDK\Build\Depends\prepare.bat` を管理者権限で実行してください。ビルドに必要なソフトウェアを chocolatey を利用してインストールします。
 3. `SpriteStudio6-SDK\Build\Depends\allDownload.bat` を一般ユーザーで実行してください。
 
 *1: Qt のバージョンは 5.11.2 を推奨しています。それ以外のバージョンを利用する場合は環境変数 `QT_PREFIX` にて 該当バージョンの Visual Studio の root path を指定してください。(e.g. 5.10.1 を利用する場合は `set QT_PREFIX=C:\Qt\5.10.1\msvc2017_64` と設定してください。)
