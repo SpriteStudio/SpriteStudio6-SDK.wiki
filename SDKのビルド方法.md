@@ -20,7 +20,7 @@ GUI でのビルド手順については [SDKのビルド方法(GUI編)](https:/
 1. 下記をインストールしてください。
     - Xcode
     - [Homebrew](https://brew.sh)
-2. `SpriteStudio6-SDK/Build/Dependsprepare_macos.sh` を一般ユーザーで実行してください。
+2. `SpriteStudio6-SDK/Build/Dependsprepare_macos.sh` を一般ユーザーで実行してください。ビルドに必要なソフトウェアを homebrew を利用してインストールします。
 
 
 # ソース取得
