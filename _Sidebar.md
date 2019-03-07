@@ -10,7 +10,8 @@
 - [更新履歴develop](https://github.com/SpriteStudio/SpriteStudio6-SDK/commits/develop)
 
 ### ツールダウンロード
- - [こちら](https://github.com/SpriteStudio/SpriteStudio6-SDK/releases/latest)
+ - [最新版](https://github.com/SpriteStudio/SpriteStudio6-SDK/releases/latest)
+ - [バージョン一覧](https://github.com/SpriteStudio/SpriteStudio6-SDK/releases)
 
 ### SS6Player、便利なツール  
   - [OPTPiX ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)  
