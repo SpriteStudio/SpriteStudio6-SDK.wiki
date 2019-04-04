@@ -3,7 +3,7 @@
 GUI でのビルド手順については [SDKのビルド方法(GUI編)](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95(GUI%E7%B7%A8))を参照してください。
 
 # ビルド準備
-## Widnwos
+## Windows
 
 1. 下記をインストールしてください。
     - Visual Studio 2017 以上
