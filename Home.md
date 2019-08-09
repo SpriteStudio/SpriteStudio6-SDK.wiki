@@ -1,6 +1,6 @@
 ===============================================================
 
-# SpriteStudio 6 SDK v1.6.0
+# SpriteStudio 6 SDK v1.7.3
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -31,7 +31,7 @@
 ご利用いただきますようお願い致します。  
 
 ## 対応するSpriteStudioのバージョンについて  
-SpriteStudio6 SDK Ver1.5.0はSpriteStudio6.2.0に対応しております。 
+SpriteStudio6 SDK Ver1.7.0はSpriteStudio6.3.0に対応しております。 
 
 [こちらのページをご参照ください。](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
 
