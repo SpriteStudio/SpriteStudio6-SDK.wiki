@@ -2,7 +2,7 @@
 ここでは　CLI でのビルド手順について記載します。
 GUI でのビルド手順については [SDKのビルド方法(GUI編)](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95(GUI%E7%B7%A8))を参照してください。
 
-# ビルド準備
+# 環境構築
 ## Windows
 
 1. 下記をインストールしてください。
@@ -10,8 +10,6 @@ GUI でのビルド手順については [SDKのビルド方法(GUI編)](https:/
     - [chocolatey](https://chocolatey.org/)
     - Qt (*1)
     - git
-2. `SpriteStudio6-SDK\Build\Depends\prepare.bat` を管理者権限で実行してください。ビルドに必要なソフトウェアを chocolatey を利用してインストールします。
-3. `SpriteStudio6-SDK\Build\Depends\allDownload.bat` を一般ユーザーで実行してください。ビルドに必要なライブラリをダウンロードし展開します。
 
 *1: Qt のバージョンは 5.11.2 を推奨しています。それ以外のバージョンを利用する場合は環境変数 `QT_PREFIX` にて 該当バージョンの Visual Studio の root path を指定してください。(e.g. 5.10.1 を利用する場合は `set QT_PREFIX=C:\Qt\5.10.1\msvc2017_64` と設定してください。)
 
@@ -20,7 +18,6 @@ GUI でのビルド手順については [SDKのビルド方法(GUI編)](https:/
 1. 下記をインストールしてください。
     - Xcode
     - [Homebrew](https://brew.sh)
-2. `SpriteStudio6-SDK/Build/Dependsprepare_macos.sh` を一般ユーザーで実行してください。ビルドに必要なソフトウェアを homebrew を利用してインストールします。
 
 
 # ソース取得
@@ -28,6 +25,14 @@ GUI でのビルド手順については [SDKのビルド方法(GUI編)](https:/
 ```bash
 git clone --recursive https://github.com/SpriteStudio/SpriteStudio6-SDK.git
 ```
+
+# 必要ファイルのダウンロード
+## Windows
+1. `SpriteStudio6-SDK\Build\Depends\prepare.bat` を管理者権限で実行してください。ビルドに必要なソフトウェアを chocolatey を利用してインストールします。
+2. `SpriteStudio6-SDK\Build\Depends\allDownload.bat` を一般ユーザーで実行してください。ビルドに必要なライブラリをダウンロードし展開します。
+
+## MacOS
+1. `SpriteStudio6-SDK/Build/Dependsprepare_macos.sh` を一般ユーザーで実行してください。ビルドに必要なソフトウェアを homebrew を利用してインストールします。
 
 
 # Ss6Converter ビルド
