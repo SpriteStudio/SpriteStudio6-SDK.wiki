@@ -29,6 +29,7 @@ git clone --recursive https://github.com/SpriteStudio/SpriteStudio6-SDK.git
 # 必要ファイルのダウンロード
 
 リポジトリ管理外のライブラリをソースディレクトリにダウンロードします。
+コマンドラインプロンプトからの実行もしくは、エクスプローラー/Finder上からbatファイルをダブルクリックしてください。
 
 ## Windows
 1. `SpriteStudio6-SDK\Build\Depends\prepare.bat` を管理者権限で実行してください。ビルドに必要なソフトウェアを chocolatey を利用してインストールします。
