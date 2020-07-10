@@ -5,39 +5,36 @@ GUI でのビルド手順については [SDKのビルド方法(GUI編)](https:/
 # 環境構築
 ## Windows
 
-1. 下記をインストールしてください。
-    - Visual Studio 2017 以上
-    - [chocolatey](https://chocolatey.org/)
-    - Qt (*1)
-    - git
+下記をインストールしてください。
+
+- Visual Studio 2017 以上
+- PowerShell
+- [Qt](https://www.qt.io/download-open-source) (*1)
+- [git](https://git-scm.com/downloads)
+- [CMake](https://cmake.org/download/)
 
 *1: Qt のバージョンは 5.11.2 を推奨しています。それ以外のバージョンを利用する場合は環境変数 `QT_PREFIX` にて 該当バージョンの Visual Studio の root path を指定してください。(e.g. 5.10.1 を利用する場合は `set QT_PREFIX=C:\Qt\5.10.1\msvc2017_64` と設定してください。)
 
 ## macOS
 
-1. 下記をインストールしてください。
-    - Xcode
-    - [Homebrew](https://brew.sh)
+下記をインストールしてください。
 
+- Xcode
+- [Qt](https://www.qt.io/download-open-source)
+- [git](https://git-scm.com/downloads)
+- [CMake](https://cmake.org/download/)
+
+Xcode 以外は [homebrew](https://brew.sh/) を利用すれば下記コマンドでインストール可能です。
+
+```bash
+brew install qt git cmake
+```
 
 # ソース取得
 
 ```bash
 git clone --recursive https://github.com/SpriteStudio/SpriteStudio6-SDK.git
 ```
-
-# ライブラリのインストール・ダウンロード
-
-リポジトリ管理外のライブラリをシステムにインストール、またはソースディレクトリにダウンロードします。
-コマンドラインプロンプトからの実行もしくは、エクスプローラー/Finder上からbatファイルをダブルクリックしてください。
-
-## Windows
-1. `SpriteStudio6-SDK\Build\Depends\prepare.bat` を**管理者権限**で実行してください。ビルドに必要なソフトウェアを chocolatey を利用してインストールします。
-2. `SpriteStudio6-SDK\Build\Depends\allDownload.bat` を一般ユーザーで実行してください。ビルドに必要なライブラリをダウンロードし展開します。
-
-## MacOS
-1. `SpriteStudio6-SDK/Build/Dependsprepare_macos.sh` を一般ユーザーで実行してください。ビルドに必要なソフトウェアを homebrew を利用してインストールします。
-
 
 # Ss6Converter ビルド
 ## Windows
@@ -56,15 +53,6 @@ Ss6Converter (コマンドライン)のビルドは`SpriteStudio6-SDK/Scripts/bu
 Ss6Converter-Qt のビルドは `SpriteStudio6-SDK/Scripts/build_convertergui_macos.sh` を実行します。
 ビルド作業ディレクトリは `SpriteStudio6-SDK/Build/Ss6ConverterGUI` となります。
 
-# Viewer ビルド
-## Windows
-`SpriteStudio6-SDK\Scripts\build_viewer_win.bat` を実行します。
-`SpriteStudio6-SDK\Build\Viewer\build` にてビルドします。
-
-## macOS
-`SpriteStudio6-SDK/Scripts/build_viewer_macos.sh` を実行します。
-`SpriteStudio6-SDK/Build/Viewer/build` にてビルドします。
-
 # Viewer2 ビルド
 ## Windows
 `SpriteStudio6-SDK\Scripts\prepare_build_viewer2_win.bat` を実行し、ビルド前の準備をします。
@@ -81,9 +69,9 @@ Ss6Converter-Qt のビルドは `SpriteStudio6-SDK/Scripts/build_convertergui_ma
 
 `SpriteStudio6-SDK\Scripts\release_win.bat` を実行します。
 
-Ss6Converter, Ss6Converter-Qt と Viewer, Viewer2 をリリースビルドし、zip 圧縮したファイルを `SpriteStudio6-SDK\Tools` に格納します。
+Ss6Converter, Ss6Converter-Qt と Viewer2 をリリースビルドし、zip 圧縮したファイルを `SpriteStudio6-SDK\Tools` に格納します。
 
 ## macOS
 `SpriteStudio6-SDK/Scripts/release_macos.sh` を実行します。
 
-Ss6Converter, Ss6Converter-Qt と Viewer, Viewer2 をリリースビルドし、dmg や zip 圧縮したファイルを `SpriteStudio6-SDK/Tools` に格納します。
+Ss6Converter, Ss6Converter-Qt と Viewer2 をリリースビルドし、zip 圧縮したファイルを `SpriteStudio6-SDK/Tools` に格納します。
