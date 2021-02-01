@@ -35,6 +35,10 @@ root -
 
 についてはコンバーターにより生成され同梱される。
 
+https://github.com/SpriteStudio/SpriteStudio6-SDK/releases
+
+( 2021/02/01 ではdevelopブランチに未マージ )
+
 thumbnail.pngは複数アニメーションが格納されている場合先頭アニメーションとなる。
 
 
