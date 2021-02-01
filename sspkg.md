@@ -33,6 +33,13 @@ root -
 
 についてはコンバーターにより生成され同梱される。
 
+コンバーターはこちらのSS6Converterを使用し、-sspkgオプションにより生成される
+
+https://github.com/SpriteStudio/SpriteStudio6-SDK/releases
+
+( 2021/02/01 ではdevelopブランチに未マージ )
+
+
 thumbnail.pngは複数アニメーションが格納されている場合先頭アニメーションとなる。
 
 
@@ -58,4 +65,8 @@ thumbnail.pngは複数アニメーションが格納されている場合先頭�
 ```
 
 ファイルリストと作成したSSのバージョン、コンバーターのバージョンが格納される
+
+## サンプル pkg
+
+https://github.com/SpriteStudio/SS6PlayerForWeb/blob/develop/TestData/MeshBone/Knight.sspkg
 
