@@ -37,5 +37,29 @@ root -
 thumbnail.pngは複数アニメーションが格納されている場合先頭アニメーションとなる。
 
 
+## sspkg.json
 
+```
+{
+  "version" : "1.00",
+  "ssversion" : "6.40",
+  "filelist" : {
+    "ssfb" : [
+       "Knight.ssfb"
+      ],
+    "org" :[
+      "Effect.png",
+      "Effect.ssce",
+      "Flame_effect.ssee",
+      "Knight.png",
+      "Knight.ssce",
+      "Knight_arrow.ssae",
+      "Knight_bomb.ssae",
+      "Knight_lance.ssae"
+      ]
+  }
+}
+```
+
+ファイルリストと作成したSSのバージョン、コンバーターのバージョンが格納される
 
