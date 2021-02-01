@@ -9,11 +9,11 @@ https://github.com/SpriteStudio/SS6PlayerForWeb/tree/develop/TestData/MeshBone
 
 例として以下のプロジェクトデータをSS6Converterを通しsspkgオプションを指定すると以下のようになる。
 
-
 ```
 root -
-     | sspkg.json
-     | _thumbnail_.png
+     + meta
+     |     | sspkg.json
+     |     | thumbnail.png
      | Knight.ssfb
      | Effect.png
      | Effect.ssce
