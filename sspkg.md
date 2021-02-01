@@ -13,18 +13,17 @@ https://github.com/SpriteStudio/SS6PlayerForWeb/tree/develop/TestData/MeshBone
 ```
 root -
      | sspkg.json
-     | thumbnail.png
-     +org |
-          | Knight.ssfb
-          | Effect.png
-          | Effect.ssce
-          | Flame_effect.ssee
-          | Knight.sspj
-          | Knight.png
-          | Knight.ssce
-          | Knight_arrow.ssae
-          | Knight_bomb.ssae
-          | Knight_lance.ssae
+     | _thumbnail_.png
+     | Knight.ssfb
+     | Effect.png
+     | Effect.ssce
+     | Flame_effect.ssee
+     | Knight.sspj
+     | Knight.png
+     | Knight.ssce
+     | Knight_arrow.ssae 
+     | Knight_bomb.ssae
+     | Knight_lance.ssae
 ```
 
 
