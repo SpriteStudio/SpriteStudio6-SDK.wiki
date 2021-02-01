@@ -1,6 +1,6 @@
 ## 概要
 
-sspkgファイルはオリジナルのデータと再生用のssfbを**ZIP**で格納したファイルになる。
+sspkgファイルはオリジナルのデータと再生用のssfbをZIPで格納したファイルになる。
 
 ## 格納状態
 
@@ -14,10 +14,8 @@ https://github.com/SpriteStudio/SS6PlayerForWeb/tree/develop/TestData/MeshBone
 root -
      | sspkg.json
      | thumbnail.png
-     +ssfb |
-           | Knight.ssfb
-     |
      +org |
+          | Knight.ssfb
           | Effect.png
           | Effect.ssce
           | Flame_effect.ssee
@@ -35,10 +33,6 @@ root -
 
 についてはコンバーターにより生成され同梱される。
 
-https://github.com/SpriteStudio/SpriteStudio6-SDK/releases
-
-( 2021/02/01 ではdevelopブランチに未マージ )
-
 thumbnail.pngは複数アニメーションが格納されている場合先頭アニメーションとなる。
 
 
@@ -48,11 +42,7 @@ thumbnail.pngは複数アニメーションが格納されている場合先頭�
 {
   "version" : "1.00",
   "ssversion" : "6.40",
-  "filelist" : {
-    "ssfb" : [
-       "Knight.ssfb"
-      ],
-    "org" :[
+  "filelist" : [
       "Effect.png",
       "Effect.ssce",
       "Flame_effect.ssee",
@@ -68,13 +58,4 @@ thumbnail.pngは複数アニメーションが格納されている場合先頭�
 ```
 
 ファイルリストと作成したSSのバージョン、コンバーターのバージョンが格納される
-
-##　sspkgサンプルファイル
-
-https://github.com/SpriteStudio/SS6PlayerForWeb/tree/develop/TestData/MeshBone/Knight.sspkg
-
-
-
-
-
 
