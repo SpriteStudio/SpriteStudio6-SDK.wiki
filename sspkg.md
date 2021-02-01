@@ -1,6 +1,6 @@
 ## 概要
 
-sspkgファイルはオリジナルのデータと再生用のssfbをZIPで格納したファイルになる。
+sspkgファイルはオリジナルのデータと再生用のssfbを**ZIP**で格納したファイルになる。
 
 ## 格納状態
 
@@ -64,4 +64,13 @@ thumbnail.pngは複数アニメーションが格納されている場合先頭�
 ```
 
 ファイルリストと作成したSSのバージョン、コンバーターのバージョンが格納される
+
+##　sspkgサンプルファイル
+
+https://github.com/SpriteStudio/SS6PlayerForWeb/tree/develop/TestData/MeshBone/Knight.sspkg
+
+
+
+
+
 
