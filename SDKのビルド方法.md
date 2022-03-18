@@ -27,7 +27,7 @@ GUI でのビルド手順については [SDKのビルド方法(GUI編)](https:/
 Xcode 以外は [homebrew](https://brew.sh/) を利用すれば下記コマンドでインストール可能です。
 
 ```bash
-brew install qt git cmake
+brew install qt@5 git cmake
 ```
 
 # ソース取得
