@@ -55,12 +55,10 @@ Ss6Converter-Qt のビルドは `SpriteStudio6-SDK/Scripts/build_convertergui_ma
 
 # Viewer2 ビルド
 ## Windows
-`SpriteStudio6-SDK\Scripts\prepare_build_viewer2_win.bat` を実行し、ビルド前の準備をします。
 `SpriteStudio6-SDK\Scripts\build_viewer2_win.bat` を実行します。
 `SpriteStudio6-SDK\Build\Viewer2\cmakeBuild` にてビルドします。
 
 ## macOS
-`SpriteStudio6-SDK/Scripts/prepare_build_viewer2_macos.sh` を実行し、ビルド前の準備をします。
 `SpriteStudio6-SDK/Scripts/build_viewer2_macos.sh` を実行します。
 `SpriteStudio6-SDK/Build/Viewer2/cmakeBuild` にてビルドします。
 
