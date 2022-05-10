@@ -7,40 +7,36 @@ GUI での開発環境の構築手順を含みます。
 
 下記をインストールしてください。
 
-- Visual Studio 2017 以上
+- Visual Studio 2019 以上
 - PowerShell
 - [Qt](https://www.qt.io/download-open-source) (*1)(*2)
 - [git](https://git-scm.com/downloads)
 - [CMake](https://cmake.org/download/)
 - [JUCE](https://juce.com/get-juce/download)
 
-*1: Qt のバージョンは 5.11.2 を推奨しています。それ以外のバージョンを利用する場合は環境変数 `QT_PREFIX` にて 該当バージョンの Visual Studio の root path を指定してください。(e.g. 5.10.1 を利用する場合は `set QT_PREFIX=C:\Qt\5.10.1\msvc2017_64` と設定してください。)
+*1: Qt のバージョンは 6.3.0 を推奨しています。それ以外のバージョンを利用する場合は環境変数 `QT_PREFIX` にて 該当バージョンの Visual Studio の root path を指定してください。(e.g. 6.3.1 を利用する場合は `set QT_PREFIX=C:\Qt\6.3.1\msvc2019_64` か `set QT_PREFIX=C:\Qt\6.3.1\msvc2019_arm64` と設定してください。)
 
 *2: Qt Creator をインストールしてください
+
 
 ## macOS
 
 下記をインストールしてください。
 
 - Xcode
-- [Qt](https://www.qt.io/download-open-source) (*1)
+- [Qt](https://www.qt.io/download-open-source) (*3)
 - [git](https://git-scm.com/downloads)
 - [CMake](https://cmake.org/download/)
 - [JUCE](https://juce.com/get-juce/download)
 
-*1: Qt Creator をインストールしてください
-
-Xcode と JUCE 以外は [homebrew](https://brew.sh/) を利用すれば下記コマンドでインストール可能です。
+Xcode と Qt 以外は [homebrew](https://brew.sh/) を利用すれば下記コマンドでインストール可能です。
 
 ```bash
-brew install qt git cmake
+brew install git cmake
 ```
 
-homebrew cask をd購入していると、 Qt Creator は下記コマンドでインストール可能です。
+*3: Ss6Converter-Qt を Universal Binary 2 (x64 と arm64 両方対応)にするには Qt 本家から Qt をダウンロードしてください。Qt のバージョンは 6.3.0 を推奨しています。それ以外のバージョンを利用する場合は環境数 `QT_PREFIX` にて Qt の root path を指定してください。(e.g. 6.3.1 を利用する場合は `export QT_PREFIX=~/Qt/6.3.1/macos` と設定してください。)
 
-```bash
-brew cask install qt-creator
-```
 
 # ソース取得
 
