@@ -86,9 +86,9 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 - JUCE 5  
 https://shop.juce.com/get-juce  
 
-## <a name="3rdPartys">SpriteStudio 5 3rdPartys  
+## <a name="3rdParty">SpriteStudio 5 3rdParty  
 ご好意で提供していただいたプログラムを公開しています。  
-ご使用の前にこちらをお読みください。[SpriteStudio 5 3rdPartys](http://spritestudio3rdparty.github.io/)  
+ご使用の前にこちらをお読みください。[SpriteStudio 5 3rdParty](http://spritestudio3rdparty.github.io/)  
 
 ## <a name="inquiry">お問い合わせ
 
