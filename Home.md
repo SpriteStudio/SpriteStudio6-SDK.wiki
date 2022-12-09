@@ -90,7 +90,7 @@ https://shop.juce.com/get-juce
 ご好意で提供していただいたプログラムを公開しています。  
 ご使用の前にこちらをお読みください。[SpriteStudio 5 3rdParty](http://spritestudio3rdparty.github.io/)  
 
-## <a name="inquiry">お問い合わせ
+## <a id="inquiry">お問い合わせ
 
 ### <a href="https://github.com/SpriteStudio/SpriteStudio6-SDK/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
 <a href="https://github.com/SpriteStudio/SpriteStudio6-SDK/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
