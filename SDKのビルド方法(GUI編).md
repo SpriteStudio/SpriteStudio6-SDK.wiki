@@ -7,14 +7,14 @@ GUI での開発環境の構築手順を含みます。
 
 下記をインストールしてください。
 
-- Visual Studio 2019 以上
+- Visual Studio 2022 以上
 - PowerShell
 - [Qt](https://www.qt.io/download-open-source) (*1)(*2)
 - [git](https://git-scm.com/downloads)
 - [CMake](https://cmake.org/download/)
 - [JUCE](https://juce.com/get-juce/download)
 
-*1: Qt のバージョンは 6.3.0 を推奨しています。それ以外のバージョンを利用する場合は環境変数 `QT_PREFIX` にて 該当バージョンの Visual Studio の root path を指定してください。(e.g. 6.3.1 を利用する場合は `set QT_PREFIX=C:\Qt\6.3.1\msvc2019_64` か `set QT_PREFIX=C:\Qt\6.3.1\msvc2019_arm64` と設定してください。)
+*1: Qt のバージョンは 6.5.1 を推奨しています。それ以外のバージョンを利用する場合は環境変数 `QT_PREFIX` にて 該当バージョンの Visual Studio の root path を指定してください。(e.g. 6.5.2 を利用する場合は `set QT_PREFIX=C:\Qt\6.5.2\msvc2019_64` か `set QT_PREFIX=C:\Qt\6.5.2\msvc2019_arm64` と設定してください。)
 
 *2: Qt Creator をインストールしてください
 
@@ -35,7 +35,7 @@ Xcode と Qt 以外は [homebrew](https://brew.sh/) を利用すれば下記コ�
 brew install git cmake
 ```
 
-*3: Ss6Converter-Qt を Universal Binary 2 (x64 と arm64 両方対応)にするには Qt 本家から Qt をダウンロードしてください。Qt のバージョンは 6.3.0 を推奨しています。それ以外のバージョンを利用する場合は環境数 `QT_PREFIX` にて Qt の root path を指定してください。(e.g. 6.3.1 を利用する場合は `export QT_PREFIX=~/Qt/6.3.1/macos` と設定してください。)
+*3: Ss6Converter-Qt を Universal Binary 2 (x64 と arm64 両方対応)にするには Qt 本家から Qt をダウンロードしてください。Qt のバージョンは 6.5.1 を推奨しています。それ以外のバージョンを利用する場合は環境数 `QT_PREFIX` にて Qt の root path を指定してください。(e.g. 6.5.2 を利用する場合は `export QT_PREFIX=~/Qt/6.5.2/macos` と設定してください。)
 
 
 # ソース取得
@@ -57,7 +57,7 @@ git clone --recursive https://github.com/SpriteStudio/SpriteStudio6-SDK.git
 
 ### Solution file の生成
 Configure ボタンを押下します。
-生成するプロジェクトのフォーマットを選択するダイアログが表示されるので `Visual Studio 16 2019` を選択し、 Finish ボタンを押します。
+生成するプロジェクトのフォーマットを選択するダイアログが表示されるので `Visual Studio 16 2022` を選択し、 Finish ボタンを押します。
 Generate ボタンを押下し、成功すれば `SpriteStudio6-SDK\Build\build` に Visual Studio のプロジェクト が生成されます。
 
 ### Visual Studio Solution のビルド
@@ -92,12 +92,12 @@ Viewer2 の開発環境構築には [JUCE](https://juce.com/get-juce/download) �
 Projucer.app を実行し、 `SpriteStudio6-SDK\Build\Viewer2\Viewer2.jucer` を開きます。
 
 ### Visual Studio Solution の生成
-`Selected exporter` で `Visual Studio 2019` を選択し、 Visual Studio のアイコンをクリックすると、 sln ファイルが生成され Visual Studio が起動します。
+`Selected exporter` で `Visual Studio 2022` を選択し、 Visual Studio のアイコンをクリックすると、 sln ファイルが生成され Visual Studio が起動します。
 
-sln ファイルは `SpriteStudio6-SDK\Build\Viewer2\Builds\VisualStudio2019\SSViewer2.sln` に生成されます。
+sln ファイルは `SpriteStudio6-SDK\Build\Viewer2\Builds\VisualStudio2022\SSViewer2.sln` に生成されます。
 
 ### Solution file のビルド
-`SpriteStudio6-SDK\Build\Viewer2\Builds\VisualStudio2019\SSViewer2.sln`　の `SSViewer2_App` をビルドしてください。
+`SpriteStudio6-SDK\Build\Viewer2\Builds\VisualStudio2022\SSViewer2.sln`　の `SSViewer2_App` をビルドしてください。
 
 
 # macOS
