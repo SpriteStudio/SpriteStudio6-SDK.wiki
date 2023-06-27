@@ -28,7 +28,7 @@
 本SDKは**リファレンス実装**を目指してメンテナンスされています。  
 特定のプラットフォームを意識した最適化は行わず、ある程度の冗長性を維持しています。  
 develop ブランチは最新の開発版のため、何らかの不具合が含まれている可能性があります。  
-安定版が必要な場合[Release](https://github.com/SpriteStudio/SpriteStudio6-SDK/releases)から取得してください。
+安定版が必要な場合[Releases](https://github.com/SpriteStudio/SpriteStudio6-SDK/releases)から取得してください。
 
 ## 対応する SpriteStudio のバージョン
 
