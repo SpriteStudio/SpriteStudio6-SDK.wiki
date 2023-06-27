@@ -1,90 +1,78 @@
 ===============================================================
 
-# SpriteStudio 6 SDK v1.7.3
+# SpriteStudio 6 SDK
 
   Copyright © CRI Middleware Co., Ltd.
 
 ===============================================================
 
-## <a name="abut">概要  
-本SDKは、[OPTPiX SpriteStudio 6](http://www.webtech.co.jp/spritestudio/)で製作されたデータ(sspj,ssce,ssae,ssee)をユーザーの皆様の再生環境に応じて柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。  
+## <a name="about">概要  
+本SDKは、[OPTPiX SpriteStudio 6以降](http://www.webtech.co.jp/spritestudio/)で製作されたデータ(sspj,ssce,ssae,ssee)をユーザーの皆様の再生環境に応じて柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。  
 
 - sspjLib :SpriteStudioのプロジェクトファイルsspjを解析するためのライブラリです。  
   - ローダー：SpriteStudio 6 形式のファイル(sspj,ssce,ssae,ssee）の読み込みモジュール  
   - アニメータ：座標変換、補間計算などを行うアニメーションモジュール  
   - ドローワー：OpenGL を利用した描画モジュール
-
 - Tools：ライブラリを使用して作成されたツールです。  
- - ビューアー：Windows/Mac 用ビューアーサンプル  
- - コンバータ：sspjファイルから再生プログラム用のファイル(.ssbp .json等)へ変換します。  
+  - ビューアー：Windows/Mac 用ビューアーサンプル  
+  - コンバータ：sspjファイルから再生プログラム用のファイル(.ssbp .json等)へ変換します。  
 
-- 想定している用途  
-本SDKの用途としては、sspjを解析して新たなプラットフォーム用プレイヤーを作成する、必要な形にデータを加工するツールの作成となります。  
-ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しております。  
+### 想定する用途
+本SDKの用途は、sspjを解析して新たなプラットフォーム用プレイヤーを作成したり、別のフォーマットにデータを加工、変換するツールの作成となります。  
+ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しています。  
 またアニメーション編集に役立つ外部ツールも公開していますので、以下のリンクを参照してみてください。  
-  - [OPTPiX ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)  
-  - [GitHubのSpriteStudioリポジトリ](https://github.com/SpriteStudio?tab=repositories)  
+- [OPTPiX ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)  
+- [GitHubのSpriteStudioリポジトリ](https://github.com/SpriteStudio?tab=repositories)  
 
-- 免責事項  
-本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、  
-何らかの不具合が含まれている可能性があることをご了承いただいた上で、  
-ご利用いただきますようお願い致します。  
+### 免責事項  
+本SDKは**リファレンス実装**を目指してメンテナンスされています。  
+特定のプラットフォームを意識した最適化は行わず、ある程度の冗長性を維持しています。  
+develop ブランチは最新の開発版のため、何らかの不具合が含まれている可能性があります。  
+安定版が必要な場合[Release](https://github.com/SpriteStudio/SpriteStudio6-SDK/releases)から取得してください。
 
-## 対応するSpriteStudioのバージョンについて  
-SpriteStudio6 SDK Ver1.7.0はSpriteStudio6.3.0に対応しております。 
+## 対応する SpriteStudio のバージョン
 
-[こちらのページをご参照ください。](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
+**SDKバージョン_SpriteStudioバージョン** の形式 (例: 2.2.0_SS7.1.0) でリリースが作られています。  
+詳しくは[Releases](https://github.com/SpriteStudio/SpriteStudio6-SDK/releases) をご覧ください。
+
+## SDKのビルド方法
+- [SDKのビルド方法](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)  
+- [(参考) SS6Converter、ビューアーをビルドする方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output6/sdk/#viewer_build)<br />*※ヘルプセンターのページにジャンプします。*
 
 ## ssbpファイルを利用する場合の注意点
+ssbpファイルにはフォーマットバージョンが存在し、ご利用の再生プログラム(SS6Player for Cocos2d-x および ssbpLib)のバージョンに応じて対応したフォーマットのファイルを出力するコンバータ(本SDK同梱)を利用する必要があります。  
+下記の対応表を確認の上、該当するバージョンのコンバータを使用してください。  
+[各バージョンの対応表はこちら](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%A8%E3%81%AE%E4%BA%92%E6%8F%9B%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
 
-- ssbpファイルにはフォーマットバージョンが存在し、ご利用の再生プログラム(SS6Player for Cocos2d-x および ssbpLib)のバージョンに応じて対応したフォーマットのファイルを出力するコンバータ(本SDK同梱)を利用する必要があります。  
-- 下記の対応表を確認の上、該当するバージョンのコンバータを使用してください。
-  - [各バージョンの対応表はこちら](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%A8%E3%81%AE%E4%BA%92%E6%8F%9B%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
-- フォーマットバージョンが異なる場合ssbpファイル読み込み時にエラーとなります。  
+## データ構造とクラスリファレンス
+[SpriteStudio5 SDK Document](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html)   
+ご注意：SpriteStudio 6 以降の追加情報は反映されていません。
 
-## 付属ツールのOSX版ダウンロードについて
-dmg形式で含まれているものはマウント後、適当なフォルダへインストールして使用してください。  
 
-## SDKのビルド方法について
-- [SpriteStudio 6 SDKの使い方 - SS6Converter、ビューアーをビルドする方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output6/sdk/#viewer_build)<br />*※ヘルプセンターのページにジャンプします。*
-- [SDKのビルド方法](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)  
-
-## リファレンス
-[こちらを参照してください。](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html) 
-
-## ブランチ について
+## ブランチルール
 SpriteStudioSDKにはmasterとdevelopがあり、プレイヤーを含む最新のコードはdevelopにコミットされます。  
-安定版と判断した段階で、developからmasterへマージしてバージョンをつけています。  
-現在のmasterに存在する不具合の修正はdevelopに反映されますので、不具合か判断が難しい場合はdevelopブランチのログを確認してみてください。  
+安定版と判断した段階で、developからmasterへマージしてバージョン番号を付与しています。
 
-## Pull Request について  
+## Pull Request
 Pull Request は大歓迎です！  
 リクエスト送信前にIssue化しておく必要はありません。  
 変更内容はコミット時のコメントに記入していただければ十分です。  
 
-## 使用しているオープンソースライブラリについて  
-このサンプル、SDKでは以下のライブラリを使用しています。  
-各ライブラリのライセンス等につきましては、下記ページよりご確認ください。  
+## 使用しているオープンソースライブラリ
 
-ローダー部分  
-- TinyXML2  
-http://www.grinninglizard.com/tinyxml/  
-- Babel  
-http://tricklib.com/cxx/ex/babel/  
-  
-レンダラー  
-- OpenGL  
-http://www.opengl.org/  
-- glew ( WIndows )  
-http://glew.sourceforge.net/  
-  
-サンプルのGUI部分  
-- glfw3   
-http://www.glfw.org/  
-- anttweakbar  
-http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download  
-- JUCE 5  
-https://shop.juce.com/get-juce  
+SDKでは以下のライブラリを使用しています。  
+各ライブラリのライセンス等については下記リンクよりご確認ください。  
+
+- ローダー
+  - [TinyXML2](http://www.grinninglizard.com/tinyxml/)
+  - [Babel](http://tricklib.com/cxx/ex/babel/)
+- レンダラー
+  - [OpenGL](http://www.opengl.org/)
+  - [glew ( Windows )](http://glew.sourceforge.net/)
+- ビューアーサンプルのGUI
+  - [glfw3](http://www.glfw.org/)
+  - [anttweakbar](http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download)
+  - [JUCE 5](https://shop.juce.com/get-juce)
 
 ## <a name="3rdParty">SpriteStudio 5 3rdParty  
 ご好意で提供していただいたプログラムを公開しています。  
