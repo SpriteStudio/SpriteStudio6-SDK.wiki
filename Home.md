@@ -37,7 +37,7 @@ develop ブランチは最新の開発版のため、何らかの不具合が含
 
 ## SDKのビルド方法
 - [SDKのビルド方法](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)  
-- [(参考) SS6Converter、ビューアーをビルドする方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output6/sdk/#viewer_build)<br />*※ヘルプセンターのページにジャンプします。*
+- [(参考) SS6Converter、ビューアーをビルドする方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output6/sdk/#viewer_build) <sub>※ヘルプセンターのページにジャンプします。</sub>
 
 ## ssbpファイルを利用する場合の注意点
 ssbpファイルにはフォーマットバージョンが存在し、ご利用の再生プログラム(SS6Player for Cocos2d-x および ssbpLib)のバージョンに応じて対応したフォーマットのファイルを出力するコンバータ(本SDK同梱)を利用する必要があります。  
@@ -81,7 +81,7 @@ SDKでは以下のライブラリを使用しています。
 ## <a name="inquiry">お問い合わせ
 
 ### <a href="https://github.com/SpriteStudio/SpriteStudio6-SDK/issues" target="_blank">こちらから過去の投稿も確認してみてください。</a>
-<a href="https://github.com/SpriteStudio/SpriteStudio6-SDK/labels/question" target="_blank">質問</a>  <a href="https://github.com/SpriteStudio/SpriteStudio6-SDK/labels/bug" target="_blank">不具合</a>  <a href="https://github.com/SpriteStudio/SpriteStudio6-SDK/labels/request" target="_blank">要望</a>  
+<a href="https://github.com/SpriteStudio/SpriteStudio6-SDK/issues?q=label%3Aquestion+" target="_blank">質問</a>  <a href="https://github.com/SpriteStudio/SpriteStudio6-SDK/labels/bug" target="_blank">不具合</a>  <a href="https://github.com/SpriteStudio/SpriteStudio6-SDK/labels/request" target="_blank">要望</a>  
 同じ内容の質問があった場合、何か追加情報がある場合はコメントに書いて下さい。  
 
 ### 質問、不具合、要望を投稿する方法
