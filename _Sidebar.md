@@ -22,7 +22,6 @@
 
 ### その他
 - [ssbp のフォーマット](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)
-
 - [sspkg のフォーマット](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/sspkg)
 
 ### [お問い合わせ](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki#inquiry)
