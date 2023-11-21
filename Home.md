@@ -45,9 +45,7 @@ ssbpファイルにはフォーマットバージョンが存在し、ご利用�
 [各バージョンの対応表はこちら](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%A8%E3%81%AE%E4%BA%92%E6%8F%9B%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
 
 ## データ構造とクラスリファレンス
-[SpriteStudio5 SDK Document](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html)   
-ご注意：SpriteStudio 6 以降の追加情報は反映されていません。
-
+[SpriteStudio6 SDK Document](https://spritestudio.github.io/SpriteStudio6-SDK/html/index.html)   
 
 ## ブランチルール
 SpriteStudioSDKにはmasterとdevelopがあり、プレイヤーを含む最新のコードはdevelopにコミットされます。  
