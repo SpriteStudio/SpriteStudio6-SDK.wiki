@@ -68,7 +68,7 @@ SDKでは以下のライブラリを使用しています。
   - [glew ( Windows )](http://glew.sourceforge.net/)
 - ビューアーサンプルのGUI
   - [glfw3](http://www.glfw.org/)
-  - [JUCE 7](https://shop.juce.com/get-juce)
+  - [JUCE 7](https://juce.com/)
 
 ## <a name="3rdParty">SpriteStudio 5 3rdParty  
 ご好意で提供していただいたプログラムを公開しています。  
