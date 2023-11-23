@@ -63,14 +63,12 @@ SDKでは以下のライブラリを使用しています。
 
 - ローダー
   - [TinyXML2](http://www.grinninglizard.com/tinyxml/)
-  - [Babel](http://tricklib.com/cxx/ex/babel/)
 - レンダラー
   - [OpenGL](http://www.opengl.org/)
   - [glew ( Windows )](http://glew.sourceforge.net/)
 - ビューアーサンプルのGUI
   - [glfw3](http://www.glfw.org/)
-  - [anttweakbar](http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download)
-  - [JUCE 5](https://shop.juce.com/get-juce)
+  - [JUCE 7](https://shop.juce.com/get-juce)
 
 ## <a name="3rdParty">SpriteStudio 5 3rdParty  
 ご好意で提供していただいたプログラムを公開しています。  
