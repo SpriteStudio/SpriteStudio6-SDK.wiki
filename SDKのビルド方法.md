@@ -14,7 +14,7 @@ GUI でのビルド手順については [SDKのビルド方法(GUI編)](https:/
 - [git](https://git-scm.com/downloads)
 - [CMake](https://cmake.org/download/)
 
-*1: Qt のバージョンは 6.5.1 を推奨しています。それ以外のバージョンを利用する場合は環境変数 `QT_PREFIX` にて 該当バージョンの Visual Studio の root path を指定してください。(e.g. 6.5.2 を利用する場合は `set QT_PREFIX=C:\Qt\6.5.2\msvc2019_64` か `set QT_PREFIX=C:\Qt\6.5.2\msvc2019_arm64` と設定してください。)
+*1: Qt のバージョンは 6.7.0 を推奨しています。それ以外のバージョンを利用する場合は環境変数 `QT_PREFIX` にて 該当バージョンの Visual Studio の root path を指定してください。(e.g. 6.7.1 を利用する場合は `set QT_PREFIX=C:\Qt\6.7.1\msvc2019_64` か `set QT_PREFIX=C:\Qt\6.7.1\msvc2019_arm64` と設定してください。)
 
 *2: x64 と arm64 の Qt を入れることを推奨しています。
 
@@ -44,7 +44,7 @@ Xcode と Qt 以外は [homebrew](https://brew.sh/) を利用すれば下記コ�
 brew install git cmake
 ```
 
-*1: Ss6Converter-Qt を Universal Binary 2 (x64 と arm64 両方対応)にするには Qt 本家から Qt をダウンロードしてください。Qt のバージョンは 6.5.1 を推奨しています。それ以外のバージョンを利用する場合は環境変数 `QT_PREFIX` にて Qt の root path を指定してください。(e.g. 6.5.2 を利用する場合は `export QT_PREFIX=~/Qt/6.5.2/macos` と設定してください。)
+*1: Ss6Converter-Qt を Universal Binary 2 (x64 と arm64 両方対応)にするには Qt 本家から Qt をダウンロードしてください。Qt のバージョンは 6.7.0 を推奨しています。それ以外のバージョンを利用する場合は環境変数 `QT_PREFIX` にて Qt の root path を指定してください。(e.g. 6.7.1 を利用する場合は `export QT_PREFIX=~/Qt/6.7.0/macos` と設定してください。)
 
 下記はオプショナルになります。ビルド高速化の為のソフトウェアです。
 
